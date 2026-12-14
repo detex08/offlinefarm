@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "offlinefarm",
+	"version": "${version}",
+	"name": "OfflineFarm",
+	"description": "Multi-zone offline farm yield & XP calculator with Mod Menu config screen.",
+	"authors": [
+		"OfflineFarm"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/offlinefarm/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.offlinefarm.OfflineFarmMod"
+		],
+		"client": [
+			"com.offlinefarm.client.OfflineFarmClientMod"
+		],
+		"modmenu": [
+			"com.offlinefarm.client.OfflineFarmModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
